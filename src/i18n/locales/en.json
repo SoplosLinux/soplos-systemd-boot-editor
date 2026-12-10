@@ -1,0 +1,146 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Minimize",
+      "maximize": "Maximize",
+      "restore": "Restore",
+      "close": "Close"
+    },
+    "title": "Soplos systemd-boot Editor",
+    "tabs": {
+      "general": {
+        "label": "General",
+        "title": "General settings",
+        "description": "Default entry, timeout, console and kernel parameters."
+      },
+      "entries": {
+        "label": "Boot entries",
+        "title": "Boot entries",
+        "description": "The entries of the boot menu, and your own ones."
+      }
+    }
+  },
+  "common": {
+    "apply": "Apply",
+    "cancel": "Cancel",
+    "close": "Close",
+    "done": "Done",
+    "error": "Error",
+    "ok": "OK",
+    "remove": "Remove",
+    "save": "Save"
+  },
+  "shell": {
+    "notes": "Notes"
+  },
+  "sidebar": {
+    "language": "Language",
+    "switchToLight": "Switch to the light theme",
+    "switchToDark": "Switch to the dark theme",
+    "aboutTooltip": "About Soplos systemd-boot Editor"
+  },
+  "about": {
+    "version": "Version {version}",
+    "tagline": "Graphical editor for systemd-boot on Soplos Linux.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "License GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "backup": {
+    "title": "Save a copy first?",
+    "body": "Before the first change, you can save a copy of the systemd-boot settings wherever you want. You will not be asked again until the program is restarted.",
+    "save": "Save a copy...",
+    "saving": "Saving...",
+    "continueWithout": "Continue without a copy",
+    "saveTitle": "Save a copy of the systemd-boot settings"
+  },
+  "pending": {
+    "count": "Pending changes: {count}",
+    "details": "Details",
+    "apply": "Apply all",
+    "discard": "Discard",
+    "remove": "Take off the list",
+    "stage": "Add to changes",
+    "removal": "To be removed",
+    "discardTitle": "Discard the changes?",
+    "discardBody": "The changes that have not been applied yet will be lost.",
+    "label": {
+      "general": "General settings",
+      "addEntry": "Add the entry {name}",
+      "removeEntry": "Remove the entry {name}"
+    }
+  },
+  "job": {
+    "runningTitle": "Applying the changes",
+    "running": "Working on it. Do not close the program; this can take a minute.",
+    "doneTitle": "Changes applied",
+    "done": "Done. The changes will be there at the next boot.",
+    "failedTitle": "Something failed",
+    "failed": "A step failed and the rest were not made. Some changes may already be in place: review them before trying again, or discard the list.",
+    "waiting": "Waiting for the first output...",
+    "showLog": "Show log",
+    "hideLog": "Hide log",
+    "close": "Close"
+  },
+  "notes": {
+    "whatTitle": "What it does",
+    "careTitle": "Keep in mind",
+    "filesTitle": "Files it touches",
+    "general": {
+      "what": "Sets how the boot menu behaves and the parameters passed to the kernel.",
+      "care": "Only text files are changed: kernels and boot loader stay as they were signed."
+    },
+    "entries": {
+      "what": "Lists the boot entries. The ones added here can be removed.",
+      "care": "Kernel entries follow what is installed. Windows and the firmware setup are found by systemd-boot itself and have no file."
+    }
+  },
+  "general": {
+    "boot": "Boot",
+    "bootSub": "What starts by default and for how long the menu waits.",
+    "bootMode": "Default entry",
+    "modeNewest": "Newest kernel",
+    "modeLast": "Last booted entry",
+    "modeLastText": "Starts whatever you chose last time.",
+    "timeout": "Timeout (seconds)",
+    "wait": "Wait until an entry is chosen",
+    "kernelParams": "Kernel parameters",
+    "noRoot": "Without root= this will not be saved.",
+    "modeNewestText": "Starts the kernel with the highest version.",
+    "modeFixed": "Fixed entry",
+    "modeFixedText": "Always starts the entry you choose below.",
+    "bootEntry": "Default boot entry",
+    "consoleMode": "Menu text size",
+    "default": "default",
+    "menu": "Menu",
+    "menuSub": "What it shows and allows.",
+    "otherOses": "Show other operating systems",
+    "firmware": "Show the firmware setup entry",
+    "editor": "Allow editing entries at boot",
+    "kernelParamsSub": "The whole command line, including root=."
+  },
+  "entries": {
+    "empty": "The menu has no entries.",
+    "add": "Add entry",
+    "duplicate": "There is already an entry with that name.",
+    "unreadable": "The boot partition can only be read as administrator.",
+    "read": "Read the entries",
+    "byDefault": "default",
+    "addSub": "In the Boot Loader Specification format.",
+    "invalid": "An entry needs a title line and a linux or efi line with a path starting with /."
+  },
+  "hints": {
+    "bootEntry": "A kernel entry disappears when that kernel is removed.",
+    "timeout": "0 hides the menu; hold the space bar at boot to see it.",
+    "consoleMode": "The resolution of the menu screen. systemd-boot has no themes.",
+    "otherOses": "Windows and other systems found on the boot partition.",
+    "firmware": "Reboots into the setup of the computer.",
+    "editor": "With Secure Boot on, systemd-boot does not allow it.",
+    "kernelParams": "Applies to the installed kernels and to new ones. A wrong parameter can stop the system from starting.",
+    "addEntry": "Paths are on the boot partition. With Secure Boot on, an unsigned file is refused."
+  },
+  "noBoot": {
+    "title": "This system does not boot with systemd-boot",
+    "body": "There is nothing to edit here. Nothing has been changed."
+  }
+}

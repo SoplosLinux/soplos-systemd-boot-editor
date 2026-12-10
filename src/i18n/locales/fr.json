@@ -1,0 +1,146 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Réduire",
+      "maximize": "Agrandir",
+      "restore": "Restaurer",
+      "close": "Fermer"
+    },
+    "title": "Soplos systemd-boot Editor",
+    "tabs": {
+      "general": {
+        "label": "Général",
+        "title": "Réglages généraux",
+        "description": "Entrée par défaut, délai, console et paramètres du noyau."
+      },
+      "entries": {
+        "label": "Entrées de démarrage",
+        "title": "Entrées de démarrage",
+        "description": "Les entrées du menu de démarrage et les vôtres."
+      }
+    }
+  },
+  "common": {
+    "apply": "Appliquer",
+    "cancel": "Annuler",
+    "close": "Fermer",
+    "done": "Terminé",
+    "error": "Erreur",
+    "ok": "OK",
+    "remove": "Supprimer",
+    "save": "Enregistrer"
+  },
+  "shell": {
+    "notes": "Annotations"
+  },
+  "sidebar": {
+    "language": "Langue",
+    "switchToLight": "Passer au thème clair",
+    "switchToDark": "Passer au thème sombre",
+    "aboutTooltip": "À propos de Soplos systemd-boot Editor"
+  },
+  "about": {
+    "version": "Version {version}",
+    "tagline": "Éditeur graphique de systemd-boot pour Soplos Linux.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Licence GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "backup": {
+    "title": "Enregistrer d'abord une copie ?",
+    "body": "Avant la première modification, vous pouvez enregistrer une copie des réglages de systemd-boot où vous voulez. La question ne sera plus posée avant le redémarrage du programme.",
+    "save": "Enregistrer une copie...",
+    "saving": "Enregistrement...",
+    "continueWithout": "Continuer sans copie",
+    "saveTitle": "Enregistrer une copie des réglages de systemd-boot"
+  },
+  "pending": {
+    "count": "Modifications en attente : {count}",
+    "details": "Détails",
+    "apply": "Tout appliquer",
+    "discard": "Abandonner",
+    "remove": "Retirer de la liste",
+    "stage": "Ajouter aux modifications",
+    "removal": "À supprimer",
+    "discardTitle": "Abandonner les modifications ?",
+    "discardBody": "Les modifications qui n'ont pas encore été appliquées seront perdues.",
+    "label": {
+      "general": "Réglages généraux",
+      "addEntry": "Ajouter l'entrée {name}",
+      "removeEntry": "Supprimer l'entrée {name}"
+    }
+  },
+  "job": {
+    "runningTitle": "Application des modifications",
+    "running": "Travail en cours. Ne fermez pas le programme ; cela peut prendre une minute.",
+    "doneTitle": "Modifications appliquées",
+    "done": "Terminé. Les changements seront là au prochain démarrage.",
+    "failedTitle": "Une étape a échoué",
+    "failed": "Une étape a échoué et les suivantes n'ont pas été faites. Certaines modifications sont peut-être déjà en place : vérifiez-les avant de réessayer, ou abandonnez la liste.",
+    "waiting": "En attente de la première sortie...",
+    "showLog": "Afficher le journal",
+    "hideLog": "Masquer le journal",
+    "close": "Fermer"
+  },
+  "notes": {
+    "whatTitle": "Ce que cela fait",
+    "careTitle": "À garder en tête",
+    "filesTitle": "Fichiers concernés",
+    "general": {
+      "what": "Définit le comportement du menu et les paramètres passés au noyau.",
+      "care": "Seuls des fichiers texte sont modifiés : les noyaux et le chargeur restent tels qu’ils ont été signés."
+    },
+    "entries": {
+      "what": "Affiche les entrées de démarrage. Celles ajoutées ici peuvent être supprimées.",
+      "care": "Les entrées de noyau suivent ce qui est installé. Windows et la configuration du micrologiciel sont détectés par systemd-boot et n’ont pas de fichier."
+    }
+  },
+  "general": {
+    "boot": "Démarrage",
+    "bootSub": "Ce qui démarre par défaut et combien de temps le menu attend.",
+    "bootMode": "Entrée par défaut",
+    "modeNewest": "Noyau le plus récent",
+    "modeLast": "Dernière entrée démarrée",
+    "modeLastText": "Démarre ce que vous avez choisi la dernière fois.",
+    "timeout": "Délai (secondes)",
+    "wait": "Attendre qu’une entrée soit choisie",
+    "kernelParams": "Paramètres du noyau",
+    "noRoot": "Sans root=, ceci ne sera pas enregistré.",
+    "modeNewestText": "Démarre le noyau à la version la plus élevée.",
+    "modeFixed": "Entrée fixe",
+    "modeFixedText": "Démarre toujours l’entrée choisie ci-dessous.",
+    "bootEntry": "Entrée de démarrage par défaut",
+    "consoleMode": "Taille du texte du menu",
+    "default": "par défaut",
+    "menu": "Menu",
+    "menuSub": "Ce qu’il affiche et permet.",
+    "otherOses": "Afficher les autres systèmes d’exploitation",
+    "firmware": "Afficher l’entrée de configuration du micrologiciel",
+    "editor": "Permettre de modifier les entrées au démarrage",
+    "kernelParamsSub": "La ligne de commande complète, root= compris."
+  },
+  "entries": {
+    "empty": "Le menu n’a aucune entrée.",
+    "add": "Ajouter une entrée",
+    "duplicate": "Une entrée porte déjà ce nom.",
+    "unreadable": "La partition de démarrage n’est lisible qu’en administrateur.",
+    "read": "Lire les entrées",
+    "byDefault": "par défaut",
+    "addSub": "Au format Boot Loader Specification.",
+    "invalid": "Une entrée a besoin d’une ligne title et d’une ligne linux ou efi avec un chemin commençant par /."
+  },
+  "hints": {
+    "bootEntry": "L’entrée d’un noyau disparaît quand ce noyau est supprimé.",
+    "timeout": "0 masque le menu ; maintenez la barre d’espace au démarrage pour l’afficher.",
+    "consoleMode": "La résolution de l’écran du menu. systemd-boot n’a pas de thèmes.",
+    "otherOses": "Windows et les autres systèmes trouvés sur la partition de démarrage.",
+    "firmware": "Redémarre vers la configuration de l’ordinateur.",
+    "editor": "Avec Secure Boot actif, systemd-boot ne le permet pas.",
+    "kernelParams": "S’applique aux noyaux installés et aux nouveaux. Un paramètre erroné peut empêcher le système de démarrer.",
+    "addEntry": "Les chemins sont ceux de la partition de démarrage. Avec Secure Boot, un fichier non signé est refusé."
+  },
+  "noBoot": {
+    "title": "Ce système ne démarre pas avec systemd-boot",
+    "body": "Il n’y a rien à modifier. Rien n’a été changé."
+  }
+}

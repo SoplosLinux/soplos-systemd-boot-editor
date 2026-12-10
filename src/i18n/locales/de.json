@@ -1,0 +1,146 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Minimieren",
+      "maximize": "Maximieren",
+      "restore": "Wiederherstellen",
+      "close": "Schließen"
+    },
+    "title": "Soplos systemd-boot Editor",
+    "tabs": {
+      "general": {
+        "label": "Allgemein",
+        "title": "Allgemeine Einstellungen",
+        "description": "Standardeintrag, Wartezeit, Konsole und Kernel-Parameter."
+      },
+      "entries": {
+        "label": "Booteinträge",
+        "title": "Booteinträge",
+        "description": "Die Einträge des Bootmenüs und Ihre eigenen."
+      }
+    }
+  },
+  "common": {
+    "apply": "Anwenden",
+    "cancel": "Abbrechen",
+    "close": "Schließen",
+    "done": "Fertig",
+    "error": "Fehler",
+    "ok": "OK",
+    "remove": "Entfernen",
+    "save": "Speichern"
+  },
+  "shell": {
+    "notes": "Hinweise"
+  },
+  "sidebar": {
+    "language": "Sprache",
+    "switchToLight": "Zum hellen Theme wechseln",
+    "switchToDark": "Zum dunklen Theme wechseln",
+    "aboutTooltip": "Über Soplos systemd-boot Editor"
+  },
+  "about": {
+    "version": "Version {version}",
+    "tagline": "Grafischer Editor für systemd-boot unter Soplos Linux.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Lizenz GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "backup": {
+    "title": "Zuerst eine Kopie speichern?",
+    "body": "Vor der ersten Änderung können Sie eine Kopie der systemd-boot-Einstellungen an einem beliebigen Ort speichern. Sie werden bis zum Neustart des Programms nicht erneut gefragt.",
+    "save": "Kopie speichern...",
+    "saving": "Wird gespeichert...",
+    "continueWithout": "Ohne Kopie fortfahren",
+    "saveTitle": "Kopie der systemd-boot-Einstellungen speichern"
+  },
+  "pending": {
+    "count": "Ausstehende Änderungen: {count}",
+    "details": "Details",
+    "apply": "Alle anwenden",
+    "discard": "Verwerfen",
+    "remove": "Von der Liste nehmen",
+    "stage": "Zu den Änderungen hinzufügen",
+    "removal": "Wird entfernt",
+    "discardTitle": "Änderungen verwerfen?",
+    "discardBody": "Änderungen, die noch nicht angewendet wurden, gehen verloren.",
+    "label": {
+      "general": "Allgemeine Einstellungen",
+      "addEntry": "Eintrag {name} hinzufügen",
+      "removeEntry": "Eintrag {name} entfernen"
+    }
+  },
+  "job": {
+    "runningTitle": "Änderungen werden angewendet",
+    "running": "Wird ausgeführt. Schließen Sie das Programm nicht; das kann eine Minute dauern.",
+    "doneTitle": "Änderungen angewendet",
+    "done": "Fertig. Die Änderungen gelten ab dem nächsten Start.",
+    "failedTitle": "Etwas ist fehlgeschlagen",
+    "failed": "Ein Schritt ist fehlgeschlagen, die folgenden wurden nicht ausgeführt. Einige Änderungen sind möglicherweise schon übernommen: prüfen Sie sie, bevor Sie es erneut versuchen, oder verwerfen Sie die Liste.",
+    "waiting": "Warte auf die erste Ausgabe...",
+    "showLog": "Protokoll anzeigen",
+    "hideLog": "Protokoll ausblenden",
+    "close": "Schließen"
+  },
+  "notes": {
+    "whatTitle": "Was es tut",
+    "careTitle": "Zu beachten",
+    "filesTitle": "Betroffene Dateien",
+    "general": {
+      "what": "Legt das Verhalten des Menüs und die Kernel-Parameter fest.",
+      "care": "Es werden nur Textdateien geändert: Kernel und Bootloader bleiben so, wie sie signiert wurden."
+    },
+    "entries": {
+      "what": "Zeigt die Booteinträge. Hier hinzugefügte lassen sich entfernen.",
+      "care": "Kernel-Einträge folgen dem Installierten. Windows und die Firmware-Einrichtung findet systemd-boot selbst; sie haben keine Datei."
+    }
+  },
+  "general": {
+    "boot": "Start",
+    "bootSub": "Was standardmäßig startet und wie lange das Menü wartet.",
+    "bootMode": "Standardeintrag",
+    "modeNewest": "Neuester Kernel",
+    "modeLast": "Zuletzt gestarteter Eintrag",
+    "modeLastText": "Startet, was beim letzten Mal gewählt wurde.",
+    "timeout": "Wartezeit (Sekunden)",
+    "wait": "Warten, bis ein Eintrag gewählt wird",
+    "kernelParams": "Kernel-Parameter",
+    "noRoot": "Ohne root= wird dies nicht gespeichert.",
+    "modeNewestText": "Startet den Kernel mit der höchsten Version.",
+    "modeFixed": "Fester Eintrag",
+    "modeFixedText": "Startet immer den unten gewählten Eintrag.",
+    "bootEntry": "Standard-Booteintrag",
+    "consoleMode": "Textgröße des Menüs",
+    "default": "Standard",
+    "menu": "Menü",
+    "menuSub": "Was es zeigt und erlaubt.",
+    "otherOses": "Andere Betriebssysteme anzeigen",
+    "firmware": "Eintrag für die Firmware-Einrichtung anzeigen",
+    "editor": "Bearbeiten der Einträge beim Start erlauben",
+    "kernelParamsSub": "Die vollständige Befehlszeile einschließlich root=."
+  },
+  "entries": {
+    "empty": "Das Menü hat keine Einträge.",
+    "add": "Eintrag hinzufügen",
+    "duplicate": "Es gibt bereits einen Eintrag mit diesem Namen.",
+    "unreadable": "Die Startpartition kann nur als Administrator gelesen werden.",
+    "read": "Einträge lesen",
+    "byDefault": "Standard",
+    "addSub": "Im Format der Boot Loader Specification.",
+    "invalid": "Ein Eintrag braucht eine Zeile title und eine Zeile linux oder efi mit einem Pfad, der mit / beginnt."
+  },
+  "hints": {
+    "bootEntry": "Der Eintrag eines Kernels verschwindet, wenn dieser entfernt wird.",
+    "timeout": "0 blendet das Menü aus; halten Sie beim Start die Leertaste, um es zu sehen.",
+    "consoleMode": "Die Auflösung des Menübildschirms. systemd-boot hat keine Themen.",
+    "otherOses": "Windows und andere auf der Startpartition gefundene Systeme.",
+    "firmware": "Startet in die Einrichtung des Computers neu.",
+    "editor": "Bei aktivem Secure Boot erlaubt systemd-boot dies nicht.",
+    "kernelParams": "Gilt für installierte und neue Kernel. Ein falscher Parameter kann den Systemstart verhindern.",
+    "addEntry": "Pfade gelten auf der Startpartition. Bei Secure Boot wird eine unsignierte Datei abgelehnt."
+  },
+  "noBoot": {
+    "title": "Dieses System startet nicht mit systemd-boot",
+    "body": "Hier gibt es nichts zu bearbeiten. Nichts wurde geändert."
+  }
+}

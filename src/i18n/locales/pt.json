@@ -1,0 +1,146 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Minimizar",
+      "maximize": "Maximizar",
+      "restore": "Restaurar",
+      "close": "Fechar"
+    },
+    "title": "Soplos systemd-boot Editor",
+    "tabs": {
+      "general": {
+        "label": "Geral",
+        "title": "Definições gerais",
+        "description": "Entrada por defeito, tempo de espera, consola e parâmetros do kernel."
+      },
+      "entries": {
+        "label": "Entradas de arranque",
+        "title": "Entradas de arranque",
+        "description": "As entradas do menu de arranque e as tuas."
+      }
+    }
+  },
+  "common": {
+    "apply": "Aplicar",
+    "cancel": "Cancelar",
+    "close": "Fechar",
+    "done": "Concluído",
+    "error": "Erro",
+    "ok": "OK",
+    "remove": "Remover",
+    "save": "Guardar"
+  },
+  "shell": {
+    "notes": "Anotações"
+  },
+  "sidebar": {
+    "language": "Idioma",
+    "switchToLight": "Mudar para o tema claro",
+    "switchToDark": "Mudar para o tema escuro",
+    "aboutTooltip": "Acerca do Soplos systemd-boot Editor"
+  },
+  "about": {
+    "version": "Versão {version}",
+    "tagline": "Editor gráfico do systemd-boot para Soplos Linux.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Licença GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "backup": {
+    "title": "Guardar primeiro uma cópia?",
+    "body": "Antes da primeira alteração podes guardar uma cópia das definições do systemd-boot onde quiseres. Não voltará a ser perguntado até reiniciares o programa.",
+    "save": "Guardar uma cópia...",
+    "saving": "A guardar...",
+    "continueWithout": "Continuar sem cópia",
+    "saveTitle": "Guardar uma cópia das definições do systemd-boot"
+  },
+  "pending": {
+    "count": "Alterações pendentes: {count}",
+    "details": "Detalhes",
+    "apply": "Aplicar tudo",
+    "discard": "Descartar",
+    "remove": "Retirar da lista",
+    "stage": "Adicionar às alterações",
+    "removal": "Será removida",
+    "discardTitle": "Descartar as alterações?",
+    "discardBody": "As alterações que ainda não foram aplicadas serão perdidas.",
+    "label": {
+      "general": "Definições gerais",
+      "addEntry": "Adicionar a entrada {name}",
+      "removeEntry": "Remover a entrada {name}"
+    }
+  },
+  "job": {
+    "runningTitle": "A aplicar as alterações",
+    "running": "A trabalhar. Não feches o programa; pode demorar um minuto.",
+    "doneTitle": "Alterações aplicadas",
+    "done": "Concluído. As alterações estarão no próximo arranque.",
+    "failedTitle": "Algo falhou",
+    "failed": "Um passo falhou e os seguintes não foram feitos. Pode haver alterações já aplicadas: revê-las antes de tentares outra vez, ou descarta a lista.",
+    "waiting": "A aguardar a primeira saída...",
+    "showLog": "Ver registo",
+    "hideLog": "Ocultar registo",
+    "close": "Fechar"
+  },
+  "notes": {
+    "whatTitle": "O que faz",
+    "careTitle": "Tem em conta",
+    "filesTitle": "Ficheiros que toca",
+    "general": {
+      "what": "Define o comportamento do menu e os parâmetros passados ao kernel.",
+      "care": "Só são alterados ficheiros de texto: os kernels e o carregador ficam como foram assinados."
+    },
+    "entries": {
+      "what": "Mostra as entradas de arranque. As adicionadas aqui podem ser removidas.",
+      "care": "As entradas de kernel seguem o que está instalado. O Windows e a configuração do firmware são detetados pelo systemd-boot e não têm ficheiro."
+    }
+  },
+  "general": {
+    "boot": "Arranque",
+    "bootSub": "O que arranca por defeito e quanto tempo o menu espera.",
+    "bootMode": "Entrada por defeito",
+    "modeNewest": "Kernel mais recente",
+    "modeLast": "Última entrada arrancada",
+    "modeLastText": "Arranca o que escolheste da última vez.",
+    "timeout": "Tempo de espera (segundos)",
+    "wait": "Esperar até ser escolhida uma entrada",
+    "kernelParams": "Parâmetros do kernel",
+    "noRoot": "Sem root= isto não será guardado.",
+    "modeNewestText": "Arranca o kernel de versão mais alta.",
+    "modeFixed": "Entrada fixa",
+    "modeFixedText": "Arranca sempre a entrada escolhida abaixo.",
+    "bootEntry": "Entrada de arranque por defeito",
+    "consoleMode": "Tamanho do texto do menu",
+    "default": "predefinido",
+    "menu": "Menu",
+    "menuSub": "O que mostra e permite.",
+    "otherOses": "Mostrar outros sistemas operativos",
+    "firmware": "Mostrar a entrada de configuração do firmware",
+    "editor": "Permitir editar as entradas no arranque",
+    "kernelParamsSub": "A linha de comandos completa, incluindo root=."
+  },
+  "entries": {
+    "empty": "O menu não tem entradas.",
+    "add": "Adicionar entrada",
+    "duplicate": "Já existe uma entrada com esse nome.",
+    "unreadable": "A partição de arranque só pode ser lida como administrador.",
+    "read": "Ler as entradas",
+    "byDefault": "por defeito",
+    "addSub": "No formato Boot Loader Specification.",
+    "invalid": "Uma entrada precisa de uma linha title e de uma linha linux ou efi com um caminho começado por /."
+  },
+  "hints": {
+    "bootEntry": "A entrada de um kernel desaparece quando esse kernel é removido.",
+    "timeout": "0 oculta o menu; mantém a barra de espaços premida no arranque para o ver.",
+    "consoleMode": "A resolução do ecrã do menu. O systemd-boot não tem temas.",
+    "otherOses": "Windows e outros sistemas encontrados na partição de arranque.",
+    "firmware": "Reinicia para a configuração do computador.",
+    "editor": "Com o Secure Boot ativo, o systemd-boot não o permite.",
+    "kernelParams": "Aplica-se aos kernels instalados e aos novos. Um parâmetro errado pode impedir o sistema de arrancar.",
+    "addEntry": "Os caminhos são da partição de arranque. Com o Secure Boot, um ficheiro não assinado é recusado."
+  },
+  "noBoot": {
+    "title": "Este sistema não arranca com o systemd-boot",
+    "body": "Não há nada para editar. Nada foi alterado."
+  }
+}

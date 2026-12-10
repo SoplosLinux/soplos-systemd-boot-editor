@@ -1,0 +1,146 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Minimizează",
+      "maximize": "Maximizează",
+      "restore": "Restaurează",
+      "close": "Închide"
+    },
+    "title": "Soplos systemd-boot Editor",
+    "tabs": {
+      "general": {
+        "label": "General",
+        "title": "Setări generale",
+        "description": "Intrarea implicită, timpul de așteptare, consola și parametrii kernelului."
+      },
+      "entries": {
+        "label": "Intrări de boot",
+        "title": "Intrări de boot",
+        "description": "Intrările meniului de pornire și cele proprii."
+      }
+    }
+  },
+  "common": {
+    "apply": "Aplică",
+    "cancel": "Anulează",
+    "close": "Închide",
+    "done": "Gata",
+    "error": "Eroare",
+    "ok": "OK",
+    "remove": "Elimină",
+    "save": "Salvează"
+  },
+  "shell": {
+    "notes": "Adnotări"
+  },
+  "sidebar": {
+    "language": "Limbă",
+    "switchToLight": "Treci la tema luminoasă",
+    "switchToDark": "Treci la tema întunecată",
+    "aboutTooltip": "Despre Soplos systemd-boot Editor"
+  },
+  "about": {
+    "version": "Versiunea {version}",
+    "tagline": "Editor grafic pentru systemd-boot în Soplos Linux.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Licență GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "backup": {
+    "title": "Salvezi mai întâi o copie?",
+    "body": "Înainte de prima modificare poți salva o copie a setărilor systemd-boot unde dorești. Nu vei mai fi întrebat până la repornirea programului.",
+    "save": "Salvează o copie...",
+    "saving": "Se salvează...",
+    "continueWithout": "Continuă fără copie",
+    "saveTitle": "Salvează o copie a setărilor systemd-boot"
+  },
+  "pending": {
+    "count": "Modificări în așteptare: {count}",
+    "details": "Detalii",
+    "apply": "Aplică tot",
+    "discard": "Renunță",
+    "remove": "Scoate din listă",
+    "stage": "Adaugă la modificări",
+    "removal": "Va fi eliminată",
+    "discardTitle": "Renunți la modificări?",
+    "discardBody": "Modificările care nu au fost încă aplicate se vor pierde.",
+    "label": {
+      "general": "Setări generale",
+      "addEntry": "Adaugă intrarea {name}",
+      "removeEntry": "Elimină intrarea {name}"
+    }
+  },
+  "job": {
+    "runningTitle": "Se aplică modificările",
+    "running": "Se lucrează. Nu închide programul; poate dura un minut.",
+    "doneTitle": "Modificări aplicate",
+    "done": "Gata. Modificările vor fi active la următoarea pornire.",
+    "failedTitle": "Ceva a eșuat",
+    "failed": "Un pas a eșuat și cei următori nu s-au făcut. Unele modificări pot fi deja aplicate: verifică-le înainte de a încerca din nou sau renunță la listă.",
+    "waiting": "Se așteaptă prima ieșire...",
+    "showLog": "Arată jurnalul",
+    "hideLog": "Ascunde jurnalul",
+    "close": "Închide"
+  },
+  "notes": {
+    "whatTitle": "Ce face",
+    "careTitle": "De reținut",
+    "filesTitle": "Fișiere atinse",
+    "general": {
+      "what": "Stabilește comportamentul meniului și parametrii transmiși kernelului.",
+      "care": "Se modifică doar fișiere text: kernelurile și încărcătorul rămân așa cum au fost semnate."
+    },
+    "entries": {
+      "what": "Afișează intrările de pornire. Cele adăugate aici pot fi șterse.",
+      "care": "Intrările de kernel urmează ce este instalat. Windows și configurarea firmware-ului sunt detectate de systemd-boot și nu au fișier."
+    }
+  },
+  "general": {
+    "boot": "Pornire",
+    "bootSub": "Ce pornește implicit și cât așteaptă meniul.",
+    "bootMode": "Intrarea implicită",
+    "modeNewest": "Cel mai nou kernel",
+    "modeLast": "Ultima intrare pornită",
+    "modeLastText": "Pornește ce ai ales data trecută.",
+    "timeout": "Timp de așteptare (secunde)",
+    "wait": "Așteaptă până se alege o intrare",
+    "kernelParams": "Parametrii kernelului",
+    "noRoot": "Fără root= aceasta nu se va salva.",
+    "modeNewestText": "Pornește kernelul cu cea mai mare versiune.",
+    "modeFixed": "Intrare fixă",
+    "modeFixedText": "Pornește mereu intrarea aleasă mai jos.",
+    "bootEntry": "Intrarea de pornire implicită",
+    "consoleMode": "Dimensiunea textului meniului",
+    "default": "implicit",
+    "menu": "Meniu",
+    "menuSub": "Ce afișează și ce permite.",
+    "otherOses": "Afișează alte sisteme de operare",
+    "firmware": "Afișează intrarea de configurare a firmware-ului",
+    "editor": "Permite editarea intrărilor la pornire",
+    "kernelParamsSub": "Linia de comandă completă, inclusiv root=."
+  },
+  "entries": {
+    "empty": "Meniul nu are intrări.",
+    "add": "Adaugă intrare",
+    "duplicate": "Există deja o intrare cu acest nume.",
+    "unreadable": "Partiția de pornire poate fi citită doar ca administrator.",
+    "read": "Citește intrările",
+    "byDefault": "implicită",
+    "addSub": "În formatul Boot Loader Specification.",
+    "invalid": "O intrare are nevoie de o linie title și de o linie linux sau efi cu o cale care începe cu /."
+  },
+  "hints": {
+    "bootEntry": "Intrarea unui kernel dispare când acel kernel este șters.",
+    "timeout": "0 ascunde meniul; ține apăsată bara de spațiu la pornire pentru a-l vedea.",
+    "consoleMode": "Rezoluția ecranului de meniu. systemd-boot nu are teme.",
+    "otherOses": "Windows și alte sisteme găsite pe partiția de pornire.",
+    "firmware": "Repornește în configurarea calculatorului.",
+    "editor": "Cu Secure Boot activ, systemd-boot nu permite acest lucru.",
+    "kernelParams": "Se aplică kernelurilor instalate și celor noi. Un parametru greșit poate împiedica pornirea sistemului.",
+    "addEntry": "Căile sunt pe partiția de pornire. Cu Secure Boot, un fișier nesemnat este refuzat."
+  },
+  "noBoot": {
+    "title": "Acest sistem nu pornește cu systemd-boot",
+    "body": "Nu este nimic de editat. Nimic nu a fost schimbat."
+  }
+}

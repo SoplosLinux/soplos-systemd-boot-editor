@@ -1,0 +1,146 @@
+{
+  "app": {
+    "window": {
+      "minimize": "Riduci a icona",
+      "maximize": "Ingrandisci",
+      "restore": "Ripristina",
+      "close": "Chiudi"
+    },
+    "title": "Soplos systemd-boot Editor",
+    "tabs": {
+      "general": {
+        "label": "Generale",
+        "title": "Impostazioni generali",
+        "description": "Voce predefinita, timeout, console e parametri del kernel."
+      },
+      "entries": {
+        "label": "Voci di avvio",
+        "title": "Voci di avvio",
+        "description": "Le voci del menu di avvio e quelle personali."
+      }
+    }
+  },
+  "common": {
+    "apply": "Applica",
+    "cancel": "Annulla",
+    "close": "Chiudi",
+    "done": "Fatto",
+    "error": "Errore",
+    "ok": "OK",
+    "remove": "Rimuovi",
+    "save": "Salva"
+  },
+  "shell": {
+    "notes": "Annotazioni"
+  },
+  "sidebar": {
+    "language": "Lingua",
+    "switchToLight": "Passa al tema chiaro",
+    "switchToDark": "Passa al tema scuro",
+    "aboutTooltip": "Informazioni su Soplos systemd-boot Editor"
+  },
+  "about": {
+    "version": "Versione {version}",
+    "tagline": "Editor grafico di systemd-boot per Soplos Linux.",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "Licenza GPL-3.0-or-later",
+    "website": "soplos.org"
+  },
+  "backup": {
+    "title": "Salvare prima una copia?",
+    "body": "Prima della prima modifica puoi salvare una copia delle impostazioni di systemd-boot dove vuoi. Non ti verrà richiesto di nuovo fino al riavvio del programma.",
+    "save": "Salva una copia...",
+    "saving": "Salvataggio...",
+    "continueWithout": "Continua senza copia",
+    "saveTitle": "Salva una copia delle impostazioni di systemd-boot"
+  },
+  "pending": {
+    "count": "Modifiche in sospeso: {count}",
+    "details": "Dettagli",
+    "apply": "Applica tutto",
+    "discard": "Scarta",
+    "remove": "Togli dall'elenco",
+    "stage": "Aggiungi alle modifiche",
+    "removal": "Verrà rimossa",
+    "discardTitle": "Scartare le modifiche?",
+    "discardBody": "Le modifiche non ancora applicate andranno perse.",
+    "label": {
+      "general": "Impostazioni generali",
+      "addEntry": "Aggiungi la voce {name}",
+      "removeEntry": "Rimuovi la voce {name}"
+    }
+  },
+  "job": {
+    "runningTitle": "Applicazione delle modifiche",
+    "running": "Operazione in corso. Non chiudere il programma; può richiedere un minuto.",
+    "doneTitle": "Modifiche applicate",
+    "done": "Fatto. Le modifiche saranno attive al prossimo avvio.",
+    "failedTitle": "Qualcosa è andato storto",
+    "failed": "Un passaggio non è riuscito e i successivi non sono stati eseguiti. Alcune modifiche potrebbero essere già attive: controllale prima di riprovare, oppure scarta l'elenco.",
+    "waiting": "In attesa del primo output...",
+    "showLog": "Mostra registro",
+    "hideLog": "Nascondi registro",
+    "close": "Chiudi"
+  },
+  "notes": {
+    "whatTitle": "Cosa fa",
+    "careTitle": "Da tenere presente",
+    "filesTitle": "File che tocca",
+    "general": {
+      "what": "Definisce il comportamento del menu e i parametri passati al kernel.",
+      "care": "Si modificano solo file di testo: kernel e bootloader restano come sono stati firmati."
+    },
+    "entries": {
+      "what": "Mostra le voci di avvio. Quelle aggiunte qui si possono rimuovere.",
+      "care": "Le voci dei kernel seguono ciò che è installato. Windows e la configurazione del firmware sono rilevati da systemd-boot e non hanno file."
+    }
+  },
+  "general": {
+    "boot": "Avvio",
+    "bootSub": "Cosa si avvia di default e quanto aspetta il menu.",
+    "bootMode": "Voce predefinita",
+    "modeNewest": "Kernel più recente",
+    "modeLast": "Ultima voce avviata",
+    "modeLastText": "Avvia ciò che hai scelto l’ultima volta.",
+    "timeout": "Timeout (secondi)",
+    "wait": "Attendi finché non si sceglie una voce",
+    "kernelParams": "Parametri del kernel",
+    "noRoot": "Senza root= questo non verrà salvato.",
+    "modeNewestText": "Avvia il kernel con la versione più alta.",
+    "modeFixed": "Voce fissa",
+    "modeFixedText": "Avvia sempre la voce scelta qui sotto.",
+    "bootEntry": "Voce di avvio predefinita",
+    "consoleMode": "Dimensione del testo del menu",
+    "default": "predefinito",
+    "menu": "Menu",
+    "menuSub": "Cosa mostra e cosa consente.",
+    "otherOses": "Mostra altri sistemi operativi",
+    "firmware": "Mostra la voce di configurazione del firmware",
+    "editor": "Consenti di modificare le voci all’avvio",
+    "kernelParamsSub": "La riga di comando completa, compreso root=."
+  },
+  "entries": {
+    "empty": "Il menu non ha voci.",
+    "add": "Aggiungi voce",
+    "duplicate": "Esiste già una voce con questo nome.",
+    "unreadable": "La partizione di avvio si può leggere solo come amministratore.",
+    "read": "Leggi le voci",
+    "byDefault": "predefinita",
+    "addSub": "Nel formato Boot Loader Specification.",
+    "invalid": "Una voce richiede una riga title e una riga linux o efi con un percorso che inizi con /."
+  },
+  "hints": {
+    "bootEntry": "La voce di un kernel scompare quando quel kernel viene rimosso.",
+    "timeout": "0 nasconde il menu; tieni premuta la barra spaziatrice all’avvio per vederlo.",
+    "consoleMode": "La risoluzione della schermata del menu. systemd-boot non ha temi.",
+    "otherOses": "Windows e altri sistemi trovati sulla partizione di avvio.",
+    "firmware": "Riavvia nella configurazione del computer.",
+    "editor": "Con Secure Boot attivo, systemd-boot non lo consente.",
+    "kernelParams": "Vale per i kernel installati e per quelli nuovi. Un parametro errato può impedire l’avvio del sistema.",
+    "addEntry": "I percorsi sono sulla partizione di avvio. Con Secure Boot un file non firmato viene rifiutato."
+  },
+  "noBoot": {
+    "title": "Questo sistema non si avvia con systemd-boot",
+    "body": "Non c’è nulla da modificare. Nulla è stato cambiato."
+  }
+}

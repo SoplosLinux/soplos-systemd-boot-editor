@@ -1,0 +1,69 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "soplos-systemd-boot-editor",
+  "version": "3.0.0",
+  "identifier": "org.soplos.systemdbooteditor",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build",
+    "devUrl": "http://localhost:1428",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Soplos systemd-boot Editor",
+        "width": 1000,
+        "height": 712,
+        "minWidth": 860,
+        "minHeight": 572,
+        "resizable": true,
+        "decorations": false,
+        "transparent": true,
+        "dragDropEnabled": false
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "deb"
+    ],
+    "publisher": "Sergi Perich",
+    "homepage": "https://soplos.org",
+    "copyright": "Copyright © 2026 Sergi Perich",
+    "license": "GPL-3.0-or-later",
+    "licenseFile": "../LICENSE",
+    "category": "Utility",
+    "shortDescription": "Graphical editor for systemd-boot on Soplos Linux",
+    "longDescription": "Configure systemd-boot on Soplos Linux: timeout and default entry, console size, kernel parameters and your own boot entries.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png"
+    ],
+    "linux": {
+      "deb": {
+        "section": "admin",
+        "priority": "optional",
+        "depends": [
+          "pkexec",
+          "systemd-boot"
+        ],
+        "desktopTemplate": "resources/debian/soplos-systemd-boot-editor.desktop.hbs",
+        "files": {
+          "/usr/share/metainfo/org.soplos.systemdbooteditor.metainfo.xml": "resources/appstream/org.soplos.systemdbooteditor.metainfo.xml",
+          "/usr/share/doc/soplos-systemd-boot-editor/copyright": "resources/debian/copyright",
+          "/usr/share/polkit-1/actions/org.soplos.systemdbooteditor.policy": "resources/polkit/org.soplos.systemdbooteditor.policy"
+        },
+        "recommends": [
+          "sbsigntool"
+        ]
+      }
+    }
+  }
+}
